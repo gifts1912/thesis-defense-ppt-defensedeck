@@ -1,0 +1,77 @@
+{
+  "name": "dsh-thesis-defense-ppt-defensedeck",
+  "version": "0.1.0",
+  "description": "Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked.",
+  "homepage": "https://zhiyuanv.com/defensedeck.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/thesis-defense-ppt-defensedeck.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "论文答辩PPT",
+    "答辩PPT",
+    "开题报告PPT",
+    "论文转PPT",
+    "毕业答辩",
+    "开题报告",
+    "组会汇报",
+    "学术PPT",
+    "thesis defense",
+    "thesis defense ppt",
+    "slides",
+    "powerpoint",
+    "pptx",
+    "presentation",
+    "academic slides",
+    "ppt",
+    "thesis",
+    "dissertation",
+    "speaker notes",
+    "group meeting",
+    "research presentation",
+    "deepseek",
+    "mcp",
+    "defensedeck"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}

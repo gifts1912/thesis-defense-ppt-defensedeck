@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/defensedeck",
+  "title": "Thesis Defense PPT & Slides · DefenseDeck",
+  "description": "Thesis defense PPT: turn a Word thesis into editable slides with your school's template.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/defensedeck.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/defensedeck.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/thesis-defense-ppt-defensedeck",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "thesis-defense-ppt-defensedeck-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

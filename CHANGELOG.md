@@ -1,0 +1,7 @@
+# Changelog
+
+## 0.1.0 (2026-12-21)
+
+- First public release. Turns a thesis (.docx) or a Markdown outline into defense slides: pages planned from the speaking time, the thesis's own figures, tables and equations, your school's PowerPoint template or a built-in theme, a check of every number against the thesis, and an editable PPTX with speaker notes plus a Word file with the script and likely questions. Files are processed on your computer.
+- All figures and tables of the thesis can be placed on request; two small ones share a slide when time is short, and DefenseDeck warns when there are more slides than minutes.
+- In VS Code the files are saved next to the thesis and one click shows them in their folder. Exporting again updates the same files unless you edited them.
