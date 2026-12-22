@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/defensedeck",
   "title": "Thesis Defense PPT & Slides · DefenseDeck",
   "description": "Thesis defense PPT: turn a Word thesis into editable slides with your school's template.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/defensedeck.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "thesis-defense-ppt-defensedeck-mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
