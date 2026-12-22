@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "thesis-defense-ppt-defensedeck-mcp@0.1.0",
+        "thesis-defense-ppt-defensedeck-mcp@0.1.1",
         "mcp"
       ]
     }

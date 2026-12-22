@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-22)
+
+- Signing in to Pro now works where the home folder cannot be written, such as inside a sandboxed agent. The sign-in is kept in a temporary folder or in memory instead, and the panel says that you may need to sign in again later.
+
 ## 0.1.0 (2026-12-21)
 
 - First public release. Turns a thesis (.docx) or a Markdown outline into defense slides: pages planned from the speaking time, the thesis's own figures, tables and equations, your school's PowerPoint template or a built-in theme, a check of every number against the thesis, and an editable PPTX with speaker notes plus a Word file with the script and likely questions. Files are processed on your computer.
