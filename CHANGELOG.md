@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.1.5 (2026-12-24)
+
+Tested with ten real theses and proposals and six real school templates, and fixed what went wrong:
+
+- School templates whose design is drawn on the slides, not in the layouts, now keep it: cover, content and closing slides are built on the template's own slides, with the sample text removed. White titles no longer end up on a white background, and the preview matches the export.
+- More theses are read correctly: English theses with "CHAPTER ONE" or "1.0" headings, reports that use only lower heading levels, proposals written as one big form, cover pages without colons, and tables continued on the next page. A single huge picture no longer stops the whole file from being read, and files up to 1 GB are accepted.
+- Slides are planned better: architecture diagrams and result charts come before screenshots, requirements analysis is treated as part of the approach, and in short talks related work shares a slide with the background.
+- Draft bullets are whole statements, no longer half sentences, and are not repeated on several slides. English sentences are shortened only by leaving words out: numbers and negations are never dropped.
+- Word files converted from PDF, which have no headings and run a whole page together, are now read into chapters with their figures and references.
+- A place name or a sentence from the declaration is no longer taken as the thesis title. If no title can be found, the file name is used and the page says so.
+- Text on the closing slide is larger in templates that have a small text box with decorations around it (19 pt became 28 pt in one real template).
+- Result curves are chosen for the slides more often in English theses.
+- Exporting again while the last deck is open in PowerPoint no longer makes it show "Repaired". On Windows, where an open file cannot be replaced, the new deck is saved under a numbered name.
+- Names such as Raft or Redis that are not in the thesis are now rejected in Chinese decks. Before, only names with several capitals or digits were checked.
+
 ## 0.1.4 (2026-12-23)
 
 - Fixed: when an AI agent ran this tool from a conversation, the anonymous usage count was not sent. Nothing is sent from Claude, as before.
