@@ -16,3 +16,5 @@ Planning, previewing, editing and the question list are free. Exporting your own
 Files are read and written on your computer. Only the thesis paragraphs for the slides being written go to the model you already use. Check every slide against your thesis before you present.
 
 https://zhiyuanv.com/defensedeck.html
+
+To open it without a file, click “+” in the right sidebar and pick the **DefenseDeck** card.
