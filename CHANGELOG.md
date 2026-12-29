@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.12 (2026-12-29)
+
+- Keep comparison groups, effect estimates and confidence intervals together in results slides and speaker notes.
+
 ## 0.1.11 (2026-12-29)
 
 - Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
