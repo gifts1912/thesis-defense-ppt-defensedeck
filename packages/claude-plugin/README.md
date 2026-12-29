@@ -1,6 +1,6 @@
 # Thesis Defense PPT & Slides · DefenseDeck
 
-Thesis defense PPT and slides: turn a thesis (Word) into an editable PowerPoint presentation for a defense, proposal or group meeting, with your school's template, your own figures and tables, and speaker notes. Numbers are checked.
+Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally.
 
 ## Documentation
 

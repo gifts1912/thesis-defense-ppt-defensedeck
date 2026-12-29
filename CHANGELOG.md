@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11 (2026-12-29)
+
+- Upgrade bilingual ASO display name, search keywords, real-UI documentation, and DeepSeek Harness integration metadata.
+
 ## 0.1.10 (2026-12-29)
 
 - Clarify the 24-hour window for syncing a website purchase in the original browser. Linked accounts can still sign in later.

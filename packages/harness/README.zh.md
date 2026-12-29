@@ -1,6 +1,6 @@
 # 论文答辩PPT与开题报告PPT · DefenseDeck（`dsh-thesis-defense-ppt-defensedeck`）
 
-论文答辩PPT与开题报告PPT：论文转PPT，把Word毕业论文做成可编辑的幻灯片；按答辩时长排页，套学校PPT模板，图表公式原样搬，数字和论文核对，带答辩讲稿；毕业答辩、中期检查、组会汇报等学术PPT都能用；本机处理。
+论文答辩PPT与开题报告PPT：毕业设计与学位论文转PPT，把Word做成可编辑论文PPT与组会PPT；按时长做PPT生成、套学校模板、原样搬图表公式核对数字并附答辩讲稿与答辩问题；本机处理。
 
 在 DeepSeek Harness 里把论文做成能直接上台讲的 PPT：
 
