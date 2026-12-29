@@ -2,6 +2,10 @@
 
 Thesis defense PPT and academic slides: turn a Word dissertation or thesis into an editable PowerPoint presentation (.pptx) for defense, proposal or group meeting with school templates, figures and speaker notes locally.
 
+![Review a Word study as slides with confidence intervals and speaker notes](https://www.zhiyuanv.com/gifs/demo-defensedeck-en.gif)
+
+Adapted from <a href="https://doi.org/10.1371/journal.pone.0278490">Bakour et al., PLOS ONE (2022)</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+
 ## Features
 
 - Plan the pages from your speaking time for a bachelor's, master's or doctoral defense, a proposal, a mid-term review or a group meeting
