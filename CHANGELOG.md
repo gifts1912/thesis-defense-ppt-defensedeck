@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.15 — 2026-12-30
+
+按当前工作场景推荐相关工具，支持服务端更新推荐内容。菜单卡片实际可见后才记录曝光，独立于任务提示的展示频率。
+
+Improve related tool suggestions with workflow context and remotely managed recommendations. Keep menu impressions separate from task prompts.
+
 ## 0.1.14 - 2026-12-30
 
 - Restore a website purchase directly from the account page and handle interrupted checkout.
