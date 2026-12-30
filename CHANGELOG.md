@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.14 - 2026-12-30
+
+- Restore a website purchase directly from the account page and handle interrupted checkout.
+
+## 0.1.13 (2026-12-30)
+
+- Show the product catalog once in the paid account panel. Keep the product website available before purchase and refresh the offer when the purchase dialog opens.
+
 ## 0.1.12 (2026-12-29)
 
 - Keep comparison groups, effect estimates and confidence intervals together in results slides and speaker notes.
