@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.18 — 2026-12-31
+
+从 DeepSeek Harness 左侧栏直接打开 DefenseDeck，在主区域使用，点“返回对话”即可回到会话。原来的右侧栏入口继续保留。
+
+Open DefenseDeck from the DeepSeek Harness left sidebar and return to chat from the main panel. The right sidebar remains available.
+
 ## 0.1.17 — 2026-12-31
 
 - 在支持的 Harness 工作区，可将上传论文生成的演示文稿直接保存到工作区。写入失败后可重试，默认仍为下载。
