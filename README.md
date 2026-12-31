@@ -15,7 +15,7 @@ Adapted from <a href="https://doi.org/10.1371/journal.pone.0278490">Bakour et al
 - Preview each slide, edit the text in place, drag pages into order, then export an editable PPTX with speaker notes and suggested times
 - Get a script and a list of likely committee questions as a Word file; files are processed on your computer
 
-Planning, previewing and editing are free. Exporting your own full deck needs Pro; each thesis can be exported twice as a 3-slide trial first. The built-in example always exports in full. Digital product: no change-of-mind refunds after payment, except where required by law.
+Planning, previewing and editing four slides are free. Viewing and exporting your own full deck needs Pro; each thesis can be exported twice as a 4-slide trial first. The built-in example always exports in full. Digital product: no change-of-mind refunds after payment, except where required by law.
 
 # 论文答辩PPT与开题报告PPT · DefenseDeck
 
@@ -37,7 +37,7 @@ Planning, previewing and editing are free. Exporting your own full deck needs Pr
 
 ## 免费和 Pro
 
-排页、模型写内容、预览、修改、讲稿和问题清单都免费，不用登录。导出自己论文的完整 PPT 和讲稿文档需要 Pro（一次买断）。数字商品，付款后不支持无理由退款。开通前，每篇论文可以免费试导出 2 次，每次 3 页，用来确认模板套得对、在自己的电脑上能改。内置示例始终可以完整导出。
+排页、模型写内容、4 页的预览与修改和问题清单都免费，不用登录。查看和导出自己论文的完整 PPT 和讲稿文档需要 Pro（一次买断）。数字商品，付款后不支持无理由退款。开通前，每篇论文可以免费试导出 2 次，每次 4 页，用来确认模板套得对、在自己的电脑上能改。内置示例始终可以完整导出。
 
 ## 在哪里用
 
@@ -69,6 +69,10 @@ defensedeck export --job <编号> [--out 输出.pptx] --json                    
 ## 隐私
 
 文件在本机读取和生成。交给模型的是要写的那几页对应的论文段落、图题和表格；封面上的姓名、导师不在里面。任务存在本机 `~/.defensedeck/jobs/`，最多保留最近 20 份。
+
+同意帮助改进后，插件会自动上报使用次数、运行环境、模板和论文规模区间、生成及导出结果、模型名称、请求的推理强度与脱敏错误码。改进报告不包含论文正文、幻灯片、文件名或路径。可随时在隐私设置中退出，退出后会清空待发统计。
+
+If you opt in, the plugin shares usage counts, environment and input size ranges, model and reasoning settings, generation and export outcomes, and error codes. Reports exclude document text, slides, filenames and paths. Leaving in Privacy clears pending statistics.
 
 ## Install
 

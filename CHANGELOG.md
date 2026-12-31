@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.17 — 2026-12-31
+
+- 在支持的 Harness 工作区，可将上传论文生成的演示文稿直接保存到工作区。写入失败后可重试，默认仍为下载。
+- Save presentations made from uploads directly to a supported Harness workspace. Retry a failed save or keep the default browser download.
+
+- 可在首次打开工作台时选择是否帮助改进，之后可随时在隐私设置中退出。新增对模型响应、文件写入、导出校验失败的诊断，连接恢复后会补发已授权的脱敏统计。
+- Choose whether to share diagnostics when opening the workbench. You can leave in Privacy. Diagnostics distinguish model response, storage and export verification errors and retry delivery after a connection failure.
+
 ## 0.1.16 — 2026-12-30
 
 改进推荐反馈统计，区分卡片展示位置与实际可见时长，并遵循推荐偏好设置。
